@@ -19,6 +19,7 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 
 **Languages**
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -42,6 +43,8 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 ![Red Hat Linux](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
@@ -66,6 +69,20 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 | 02 | [Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition) | Enforced storage persistence for `client_id` and `session_id` in `localStorage` and `sessionStorage` to preserve user sessions across page reloads. Corrected schema field mappings for search queries and brand facet filters (`Brand.keyword` to `brand.keyword`). | [#188](https://github.com/o19s/chorus-opensearch-edition/pull/188) |
 
 ## Featured Projects
+
+<p>
+  <strong>quorumlog — Raft-Replicated Key-Value Store &amp; Cluster Visualizer</strong>
+  <a href="https://github.com/challacharitho-wq/quorumlog"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+*Go | Raft | React 19 | TypeScript | Docker Compose | Prometheus | Grafana*
+
+- Consensus From Scratch: Implemented leader election, log replication with `XTerm`/`XIndex`/`XLen` backtrack, Figure 8 commit rule, leader no-op barrier, atomic persistence, snapshots, and ReadIndex linearizable reads.
+- Chaos Verified: Built a deterministic 1000-trial chaos simulator (`cmd/chaos`) passing **1000/1000 (100.00%)** with 3,280 committed writes, 3,989 injected faults, and 10% RPC drop; caught and fixed 3 real Raft bugs documented in `README.md`.
+- Measured Live Benchmarks: 3-node local HTTP cluster hit **100.2 writes/sec**, **p99 11.35ms** commit latency, and **426ms** leader-kill failover recovery, paired with an interactive SVG mesh visualizer and Prometheus/Grafana stack.
+
+---
+
 
 <p>
   <strong>parent-communication-backend — Modular School Communication API &amp; Agent</strong>
