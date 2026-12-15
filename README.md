@@ -1,53 +1,69 @@
-﻿# Challa Charith
+# About Me
 
-Computer Science student (B.Tech, SRM University AP, 2028) focused on backend systems and cloud infrastructure. I build APIs, desktop tools and LLM-backed utilities, and I administer RHEL servers for fun and for the RHCSA track.
+Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend systems, distributed computing, and cloud infrastructure. I build APIs, desktop tools, and LLM-backed utilities, and I administer RHEL 9 servers on the RHCSA track.
 
-Open to backend, cloud and DevOps internships.
+- Pursuing B.Tech in CSE at SRM University AP (Distributed & Cloud Computing)
+- Focused on Backend Engineering, Cloud Infrastructure, and Linux/RHEL administration
+- Building full-stack TypeScript apps, Electron desktop tools, and LangGraph/LLM agents
+- Coursework in C, C++, Java, SQL, and Verilog (RV32I decoder)
+- Open to backend, cloud, and DevOps internships
 
-## What I'm building now
+## Socials
 
-**Notchpeel** is a Windows teleprompter overlay that sits just below the webcam, so you read while looking at the lens. Script import (PDF and DOCX) runs fully offline, and releases are built by GitHub Actions.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/challa-charith)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Challacharith.o@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/challacharitho-wq)
 
-**parent-communication-backend** is a school-parent API with an LLM agent that answers parent queries about attendance and marks. Next up is tightening the agent graph and auth boundaries.
+## Tech Stack
 
-## Projects
+**Languages**
 
-**[parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend)**
-Modular API plus a LangGraph agent that answers parent questions from school data.
-Express, TypeScript, Prisma, PostgreSQL, Better Auth, Groq. Env validated with Zod, endpoints documented in OpenAPI.
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**[parent-communication-frontend](https://github.com/challacharitho-wq/parent-communication-frontend)** ([Demo](https://parent-communication-frontend.vercel.app))
-Web client for parents and teachers: attendance, marks and PTM scheduling.
-React 19, TanStack Router and Query, Express 5.
+**Backend, Databases & Cloud**
 
-**[Notchpeel](https://github.com/challacharitho-wq/Notchpeel)** ([Release v1.0.0](https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0))
-Always-on-top teleprompter for Windows, anchored under the webcam.
-Electron, React, TypeScript, Vite, pdfjs-dist, mammoth.
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Red Hat Linux](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-**[App-generator](https://github.com/challacharitho-wq/App-generator)** ([Demo](https://app-generator-inky.vercel.app))
-Config-driven CRM and tracker: upload a CSV, get a working app on a three-table relational schema.
-Next.js, Prisma, PostgreSQL, NextAuth, papaparse.
+**Frontend, Desktop & Tools**
 
-[AeroChoice](https://github.com/challacharitho-wq/AeroChoice) ([Demo](https://aero-choice.vercel.app))
-Type a trip in plain English, get a structured cost breakdown and cheaper alternatives.
-Next.js, React 19, TypeScript, Tailwind v4, Gemini.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 
-**[Reverbrate](https://github.com/challacharitho-wq/Reverbrate)** ([Demo](https://reverbrate-omega.vercel.app))
-Music streaming app. API containers stay stateless; audio lives in Cloudinary, so the API can be restarted or scaled freely.
-Express, MongoDB, JWT, React, Zustand, Howler.js.
+## Selected Projects
 
-## Stack
+- **[parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend)** — Modular Express + TypeScript API with a LangGraph/Groq agent answering parent queries from school data. Stack: Prisma v7, PostgreSQL, Better Auth, Zod, OpenAPI.
+- **[parent-communication-frontend](https://github.com/challacharitho-wq/parent-communication-frontend)** ([Demo](https://parent-communication-frontend.vercel.app)) — Web client for parents and teachers covering attendance, marks, and PTM scheduling. Stack: React 19, TanStack Router/Query, Express 5.
+- **[Notchpeel](https://github.com/challacharitho-wq/Notchpeel)** ([Release v1.0.0](https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0)) — Always-on-top Windows teleprompter anchored below the webcam with offline PDF/DOCX import and GitHub Actions release builds. Stack: Electron 33, React 18, TypeScript, Vite.
+- **[App-generator](https://github.com/challacharitho-wq/App-generator)** ([Demo](https://app-generator-inky.vercel.app)) — Config-driven CRM and tracker with CSV ingestion on a three-table relational schema. Stack: Next.js 14, Prisma, PostgreSQL, NextAuth v5 beta, papaparse.
+- **[AeroChoice](https://github.com/challacharitho-wq/AeroChoice)** ([Demo](https://aero-choice.vercel.app)) — Parses free-text trip preferences into structured cost breakdowns. Stack: Next.js 16, React 19, TypeScript, Tailwind CSS v4.
+- **[Reverbrate](https://github.com/challacharitho-wq/Reverbrate)** ([Demo](https://reverbrate-omega.vercel.app)) — Audio streaming app keeping API containers stateless by storing media in Cloudinary. Stack: Express 5, MongoDB/Mongoose, JWT, React 19, Zustand, Howler.js.
 
-Daily use: TypeScript, Node.js, React, Next.js, Express, PostgreSQL, Prisma, Git, GitHub Actions
-Working knowledge: Python, MongoDB, Electron, LangGraph, Linux (RHEL), Tailwind
-Coursework: C, C++, Java, SQL, Verilog (RV32I decoder)
+## Systems & Cloud
 
-## Systems and cloud
+Working through RHEL 9 administration for RHCSA (users, storage, SELinux, networking, services). Lab notes and writeups: TODO.
 
-Working through RHEL 9 administration for RHCSA (users, storage, SELinux, networking, services). Writeups and lab notes: [link-when-published]
+## Connect
 
-## Contact
-
-Email: Challacharith.o@gmail.com
-LinkedIn: https://www.linkedin.com/in/challa-charith
-
+Open to backend, cloud, and DevOps internships, technical discussions, and open-source collaboration.
