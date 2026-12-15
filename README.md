@@ -1,34 +1,52 @@
 # Challa Charith
 
-B.Tech Computer Science student at SRM University AP (2024-28), specializing in Distributed & Cloud Computing. Building backend APIs, desktop tools, and applied ML/LLM utilities with clear trade-offs and simple deployment.
+Computer Science student (B.Tech, SRM University AP, 2028) focused on backend systems and cloud infrastructure. I build APIs, desktop tools and LLM-backed utilities, and I administer RHEL servers for fun and for the RHCSA track.
 
-## About
+Open to backend, cloud and DevOps internships.
 
-I study how services stay reliable under real constraints: schema design, auth boundaries, stateless media storage, and fast local tooling. Most of my recent work is in TypeScript (Node.js, Express, Next.js, React, Electron), PostgreSQL with Prisma, and Python. Outside coursework, I spend time on Linux/RHEL administration, cloud fundamentals, and low-level systems exercises including an RV32I decoder.
+## What I'm building now
 
-## Currently working on
+**Notchpeel** is a Windows teleprompter overlay that sits just below the webcam, so you read while looking at the lens. Script import (PDF and DOCX) runs fully offline, and releases are built by GitHub Actions.
 
-- Hardening [Notchpeel](https://github.com/challacharitho-wq/Notchpeel), a Windows always-on-top teleprompter overlay with local PDF/DOCX parsing and GitHub Actions release builds.
-- Refining the modular backend and agent graph in [parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend) and its companion client.
+**parent-communication-backend** is a school-parent API with an LLM agent that answers parent queries about attendance and marks. Next up is tightening the agent graph and auth boundaries.
 
-## Selected projects
+## Projects
 
-- [parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend) — Express, TypeScript, Prisma v7, PostgreSQL, Better Auth, LangGraph, Groq. Modular API and parent-query agent with Zod env validation and OpenAPI docs.
-- [Notchpeel](https://github.com/challacharitho-wq/Notchpeel) — Electron 33, React 18, TypeScript, Vite, `pdfjs-dist`, `mammoth`. Frameless Windows teleprompter anchored below the webcam with offline script import and CI release builds.
-- [parent-communication-frontend](https://github.com/challacharitho-wq/parent-communication-frontend) — React 19, TanStack Router, TanStack Query, Express 5, TypeScript. Web client for parent and teacher views over attendance, marks, and PTM scheduling.
-- [App-generator](https://github.com/challacharitho-wq/App-generator) — Next.js 14, Prisma, PostgreSQL, NextAuth v5 beta, `papaparse`. Config-driven CRM and internal tracker with CSV ingestion and three-table relational schema.
-- [AeroChoice](https://github.com/challacharitho-wq/AeroChoice) — Next.js 16, React 19, TypeScript, Tailwind CSS v4. Travel comparison tool that parses free-text trip constraints into structured cost breakdowns.
-- [Reverbrate](https://github.com/challacharitho-wq/Reverbrate) — Express 5, MongoDB/Mongoose, Cloudinary, JWT, React 19, Zustand, Howler.js. Audio streaming app separating ephemeral API containers from persistent media storage.
+**[parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend)**
+Modular API plus a LangGraph agent that answers parent questions from school data.
+Express, TypeScript, Prisma, PostgreSQL, Better Auth, Groq. Env validated with Zod, endpoints documented in OpenAPI.
 
-## Skills
+**[parent-communication-frontend](https://github.com/challacharitho-wq/parent-communication-frontend)**
+Web client for parents and teachers: attendance, marks and PTM scheduling.
+React 19, TanStack Router and Query, Express 5.
 
-- Cloud / Linux: Linux/RHEL administration, GitHub Actions, PostgreSQL, MongoDB, Cloudinary, REST/OpenAPI
-- Languages: TypeScript, JavaScript, Python, C++, SQL
-- Tools: Node.js, Express, Next.js, React, Electron, Prisma, Better Auth, Vite, Tailwind CSS, Biome, Zod, Git
-- ML / AI: LangGraph, Groq API, Google GenAI SDK, Hugging Face Transformers (`flan-t5-small`)
+**[Notchpeel](https://github.com/challacharitho-wq/Notchpeel)**
+Always-on-top teleprompter for Windows, anchored under the webcam.
+Electron, React, TypeScript, Vite, pdfjs-dist, mammoth.
+
+**[App-generator](https://github.com/challacharitho-wq/App-generator)**
+Config-driven CRM and tracker: upload a CSV, get a working app on a three-table relational schema.
+Next.js, Prisma, PostgreSQL, NextAuth, papaparse.
+
+[AeroChoice](https://github.com/challacharitho-wq/AeroChoice)
+Type a trip in plain English, get a structured cost breakdown and cheaper alternatives.
+Next.js, React 19, TypeScript, Tailwind v4, Gemini.
+
+**[Reverbrate](https://github.com/challacharitho-wq/Reverbrate)**
+Music streaming app. API containers stay stateless; audio lives in Cloudinary, so the API can be restarted or scaled freely.
+Express, MongoDB, JWT, React, Zustand, Howler.js.
+
+## Stack
+
+Daily use: TypeScript, Node.js, React, Next.js, Express, PostgreSQL, Prisma, Git, GitHub Actions
+Working knowledge: Python, MongoDB, Electron, LangGraph, Linux (RHEL), Tailwind
+Coursework: C, C++, Java, SQL, Verilog (RV32I decoder)
+
+## Systems and cloud
+
+Working through RHEL 9 administration for RHCSA (users, storage, SELinux, networking, services). Writeups and lab notes: [link-when-published]
 
 ## Contact
 
-- Email: TODO
-- LinkedIn: TODO
-- GitHub: [challacharitho-wq](https://github.com/challacharitho-wq)
+Email: Challacharith.o@gmail.com
+LinkedIn: https://www.linkedin.com/in/challa-charith
