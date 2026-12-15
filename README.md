@@ -61,6 +61,16 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 ![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 
+**CAD & Hardware**
+
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51937?style=for-the-badge&logo=autodesk&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=for-the-badge&logo=dassaultsystemes&logoColor=white)
+![Solid Edge](https://img.shields.io/badge/Solid%20Edge-009999?style=for-the-badge&logo=siemens&logoColor=white)
+![ADAMS](https://img.shields.io/badge/ADAMS-333333?style=for-the-badge&logoColor=white)
+![Vivado](https://img.shields.io/badge/Vivado-E01F27?style=for-the-badge&logo=amd&logoColor=white)
+![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-1F6FEB?style=for-the-badge&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly%20(ASM)-52525B?style=for-the-badge&logoColor=white)
+
 ## Open Source Contributions
 
 | # | Project | Contribution & Impact | PRs Merged |
