@@ -64,14 +64,88 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 | 01 | [Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition) | Resolved cross-session cart state desynchronization by replacing DOM mutation with an event-driven `cart_updated` custom event bus. Upgraded Docker environment to Node 20 and added an automated Playwright E2E integration test suite in GitHub Actions CI. | [#190](https://github.com/o19s/chorus-opensearch-edition/pull/190) |
 | 02 | [Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition) | Enforced storage persistence for `client_id` and `session_id` in `localStorage` and `sessionStorage` to preserve user sessions across page reloads. Corrected schema field mappings for search queries and brand facet filters (`Brand.keyword` to `brand.keyword`). | [#188](https://github.com/o19s/chorus-opensearch-edition/pull/188) |
 
-## Selected Projects
+## Featured Projects
 
-- **[parent-communication-backend](https://github.com/challacharitho-wq/parent-communication-backend)** — Modular Express + TypeScript API with a LangGraph/Groq agent answering parent queries from school data. Stack: Prisma v7, PostgreSQL, Better Auth, Zod, OpenAPI.
-- **[parent-communication-frontend](https://github.com/challacharitho-wq/parent-communication-frontend)** ([Demo](https://parent-communication-frontend.vercel.app)) — Web client for parents and teachers covering attendance, marks, and PTM scheduling. Stack: React 19, TanStack Router/Query, Express 5.
-- **[Notchpeel](https://github.com/challacharitho-wq/Notchpeel)** ([Release v1.0.0](https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0)) — Always-on-top Windows teleprompter anchored below the webcam with offline PDF/DOCX import and GitHub Actions release builds. Stack: Electron 33, React 18, TypeScript, Vite.
-- **[App-generator](https://github.com/challacharitho-wq/App-generator)** ([Demo](https://app-generator-inky.vercel.app)) — Config-driven CRM and tracker with CSV ingestion on a three-table relational schema. Stack: Next.js 14, Prisma, PostgreSQL, NextAuth v5 beta, papaparse.
-- **[AeroChoice](https://github.com/challacharitho-wq/AeroChoice)** ([Demo](https://aero-choice.vercel.app)) — Parses free-text trip preferences into structured cost breakdowns. Stack: Next.js 16, React 19, TypeScript, Tailwind CSS v4.
-- **[Reverbrate](https://github.com/challacharitho-wq/Reverbrate)** ([Demo](https://reverbrate-omega.vercel.app)) — Audio streaming app keeping API containers stateless by storing media in Cloudinary. Stack: Express 5, MongoDB/Mongoose, JWT, React 19, Zustand, Howler.js.
+<p>
+  <strong>parent-communication-backend — Modular School Communication API &amp; Agent</strong>
+  <a href="https://github.com/challacharitho-wq/parent-communication-backend"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+*Express | TypeScript | Prisma v7 | PostgreSQL | Better Auth | LangGraph | Groq | Zod*
+
+- Feature-Module Architecture: Organized `src/features/` into `admin`, `auth`, `authentication`, `health`, `parent`, and `teacher` modules with OpenAPI/Swagger specs in `src/docs/`.
+- Startup Safety & Auth: Validated all environment variables at boot via Zod in `src/config/env.ts` and handled Google OAuth and cookie sessions with Better Auth.
+- AI Agent & Storage: Paired LangGraph with Groq (`llama-3.3-70b-versatile`) for parent query handling and PostgreSQL through Prisma v7 (`@prisma/adapter-pg`).
+
+---
+
+<p>
+  <strong>Notchpeel — Windows Always-on-Top Teleprompter Overlay</strong>
+  <a href="https://github.com/challacharitho-wq/Notchpeel"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0"><img align="right" src="https://img.shields.io/badge/Release%20v1.0.0-2EA043?style=flat&logo=windows&logoColor=white" alt="Release v1.0.0" /></a>
+</p>
+
+*Electron 33 | React 18 | TypeScript | Vite | Tailwind CSS | pdfjs-dist | mammoth*
+
+- Frameless Desktop Overlay: Anchors an always-on-top Electron window directly under the webcam so presenters maintain eye contact above fullscreen apps.
+- Offline Script Parsing: Parses PDF and DOCX files locally with `pdfjs-dist`, `mammoth`, and `jszip`, detecting inline cues (`[LOOK AT CAMERA]`, `[PAUSE 3s]`) in `src/utils/textParser.ts`.
+- Release Automation: Runs TypeScript checks in `.github/workflows/ci.yml` and builds Windows installers on `v*` tags via GitHub Actions.
+
+---
+
+<p>
+  <strong>parent-communication-frontend — School Portal Web Client</strong>
+  <a href="https://github.com/challacharitho-wq/parent-communication-frontend"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://parent-communication-frontend.vercel.app"><img align="right" src="https://img.shields.io/badge/Live%20Demo-2EA043?style=flat&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+*React 19 | TypeScript | Vite | TanStack Router | TanStack Query | Express 5 | Tailwind CSS*
+
+- Typed Routing & Data Fetching: Uses TanStack Router and TanStack Query to manage role-specific views for attendance, marks, remarks, and PTM scheduling.
+- Form Validation: Pairs React Hook Form with Zod resolvers across parent and teacher workflows.
+- Single-Bundle Serving: Bundles `server.ts` with `esbuild` into `dist/server.cjs` on Express 5 for unified deployment alongside the Vite client.
+
+---
+
+<p>
+  <strong>App-generator — Config-Driven CRM &amp; Internal Tracker</strong>
+  <a href="https://github.com/challacharitho-wq/App-generator"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://app-generator-inky.vercel.app"><img align="right" src="https://img.shields.io/badge/Live%20Demo-2EA043?style=flat&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+*Next.js 14 | TypeScript | Prisma 6 | PostgreSQL | NextAuth v5 beta | papaparse | Tailwind CSS*
+
+- Compact Relational Model: Drives customizable entities and tracker views from three Prisma models (`User`, `EntityRecord`, `AppConfigState`) instead of hardcoded tables per workflow.
+- Bulk CSV Ingestion: Parses uploaded CSV files via `papaparse` into structured records behind authenticated Next.js routes.
+- Session Security: Enforces route protection in `middleware.ts` and `auth.ts` using database-backed NextAuth sessions and `bcryptjs` password hashing.
+
+---
+
+<p>
+  <strong>AeroChoice — Natural-Language Travel Cost Comparator</strong>
+  <a href="https://github.com/challacharitho-wq/AeroChoice"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://aero-choice.vercel.app"><img align="right" src="https://img.shields.io/badge/Live%20Demo-2EA043?style=flat&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+*Next.js 16 | React 19 | TypeScript | Tailwind CSS v4 | ESLint 9*
+
+- Local Intent Parsing: Converts free-text trip preferences into structured constraints via `src/lib/ai/parseIntent.ts` with no required external API keys.
+- Co-located API Routes: Serves `/api/destinations` and `/api/recommend` directly from the Next.js App Router against structured records in `src/lib/data/destinations.ts`.
+- Cost Comparison UI: Renders side-by-side destination breakdowns using `ResultsPanel.tsx` and `CostBars.tsx`.
+
+---
+
+<p>
+  <strong>Reverbrate — Full-Stack Audio Streaming App</strong>
+  <a href="https://github.com/challacharitho-wq/Reverbrate"><img align="right" src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://reverbrate-omega.vercel.app"><img align="right" src="https://img.shields.io/badge/Live%20Demo-2EA043?style=flat&logo=vercel&logoColor=white" alt="Live Demo" /></a>
+</p>
+
+*Express 5 | MongoDB | Mongoose 9 | Cloudinary | JWT | React 19 | Zustand | Howler.js*
+
+- Stateless API Storage Split: Streams uploaded audio through `multer-storage-cloudinary` straight to Cloudinary so API containers never hold persistent media files.
+- Auth & Metadata: Stores users, tracks, and playlists in MongoDB with `bcrypt` password hashing and stateless JWT bearer authentication.
+- Persistent Client Playback: Uses Zustand and Howler.js in the React 19 client to maintain playback queues across route transitions.
 
 ## Systems & Cloud
 
