@@ -40,6 +40,9 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Red Hat Linux](https://img.shields.io/badge/RHEL-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 **Frontend, Desktop & Tools**
@@ -53,6 +56,13 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Biome](https://img.shields.io/badge/Biome-60A5FA?style=for-the-badge&logo=biome&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+
+## Open Source Contributions
+
+| # | Project | Contribution & Impact | PRs Merged |
+| :--- | :--- | :--- | :---: |
+| 01 | [Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition) | Resolved cross-session cart state desynchronization by replacing DOM mutation with an event-driven `cart_updated` custom event bus. Upgraded Docker environment to Node 20 and added an automated Playwright E2E integration test suite in GitHub Actions CI. | [#190](https://github.com/o19s/chorus-opensearch-edition/pull/190) |
+| 02 | [Chorus OpenSearch](https://github.com/o19s/chorus-opensearch-edition) | Enforced storage persistence for `client_id` and `session_id` in `localStorage` and `sessionStorage` to preserve user sessions across page reloads. Corrected schema field mappings for search queries and brand facet filters (`Brand.keyword` to `brand.keyword`). | [#188](https://github.com/o19s/chorus-opensearch-edition/pull/188) |
 
 ## Selected Projects
 
