@@ -177,7 +177,7 @@ Computer Science student (B.Tech, SRM University AP, 2024-28) focused on backend
 
 ## Systems & Cloud
 
-Working through RHEL 9 administration for RHCSA (users, storage, SELinux, networking, services). Lab notes and writeups: TODO.
+Preparing for RHCSA on RHEL 9, practising in a cloud lab: user and group management, LVM storage, SELinux, firewalld, networking and systemd services. Also learning Azure fundamentals, with a Data Factory and Databricks pipeline project planned.
 
 ## Connect
 
